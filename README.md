@@ -1,5 +1,7 @@
 # motion-graphics
 
+> **This is a fork** of [Barty-Bart/motion-graphics](https://github.com/Barty-Bart/motion-graphics) by Bart, who made these skills. The skills here are unchanged. For the latest version, use the original.
+
 Free video-editing skills for Claude Code. Each skill does one job.
 
 ## Skills
